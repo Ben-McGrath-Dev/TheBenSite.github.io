@@ -70,3 +70,8 @@ button {
   display: flex;
   justify-content: center;
 }
+
+.redacted span {
+    background-color: white;
+    color: white;
+}
